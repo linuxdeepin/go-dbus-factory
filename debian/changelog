@@ -1,3 +1,9 @@
+golang-github-linuxdeepin-go-dbus-factory (6.3.0) unstable; urgency=medium
+
+  * chore: Sync release-line guard template
+
+ -- Fangxun Zhao <zhaofangxun@uniontech.com>  Thu, 10 Dec 2026 17:31:59 +0800
+
 golang-github-linuxdeepin-go-dbus-factory (2.0.31) unstable; urgency=medium
 
   * refactor: 移除 SetShortIdleState 接口方法
